@@ -1,0 +1,32 @@
+version: 1
+metadata:
+  id: "TASK-UI-204"
+  specId: "SPEC-UI-002"
+  title: "Padronizar Topnav/Login e remover módulo NFSe"
+  assignees:
+    - "frontend-team"
+  createdAt: "2025-02-14"
+  completedAt: "2025-11-08"
+  status: "completed"
+context:
+  summary: >
+    Aplicar o tema Muse em todos os pontos ainda fora do padrão (top navigation, telas de autenticação e quaisquer cabeçalhos auxiliares) e descontinuar completamente o módulo de NFSe no frontend.
+  deliverables:
+    - "Topnav, headers contextuais e ícones de usuário auditados e refeitos com os componentes Muse."
+    - "Fluxo de login/register ajustado para o visual Muse, incluindo estados de erro/carregamento."
+    - "Código, rotas e assets relacionados a NFSe removidos, garantindo que apenas CT-e permaneça ativo."
+plan:
+  implementationSteps:
+    - "Inventariar telas/cabeçalhos sem estilo Muse (MainLayout, login, fallback pages) e definir novos layouts."
+    - "Refatorar páginas de autenticação e componentes compartilhados aplicando tokens do tema e componentes Antd equivalentes."
+    - "Remover módulo NFSe (rotas, componentes, assets) e ajustar navegação para refletir apenas CT-e."
+  dependencies:
+    - "Concluir TASK-UI-201 (layout base) para herdar tokens e estilos globais."
+links:
+  pullRequests: []
+  relatedDocs:
+    - "docs/specs/archive/SPEC-UI-002.yaml"
+tracking:
+  statusNotes:
+    - "2025-02-14: Trabalho iniciado; task movida para in-progress."
+    - "2025-11-08: Topnav e login alinhados ao Muse e módulo NFSe removido do frontend."

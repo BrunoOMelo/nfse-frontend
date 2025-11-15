@@ -1,0 +1,30 @@
+version: 1
+metadata:
+  id: "TASK-UI-203"
+  specId: "SPEC-UI-002"
+  title: "Fluxos avançados e hardening do CT-E"
+  assignees:
+    - "frontend-team"
+  createdAt: "2025-02-14"
+  completedAt: "2025-11-08"
+  status: "completed"
+context:
+  summary: >
+    Cobrir os fluxos complementares de CT-E no novo tema, garantindo estabilidade sem incluir a etapa de testes automatizados neste ciclo.
+  deliverables:
+    - "Fluxos de emissão, cancelamento e eventos complementares reescritos com componentes Muse."
+plan:
+  implementationSteps:
+    - "Migrar formulários e modais avançados de CT-E validando uploads e validações específicas."
+    - "Executar smoke tests manuais e ajustar regressões visualmente identificadas."
+  dependencies:
+    - "Conclusão da TASK-UI-202 para garantir telas base estabilizadas."
+links:
+  pullRequests: []
+  relatedDocs:
+    - "docs/specs/archive/SPEC-UI-002.yaml"
+tracking:
+  statusNotes:
+    - "2025-02-14: Fluxos de emissão/cancelamento/eventos reescritos com componentes Muse e integrações Focus."
+    - "2025-02-14: Trabalho iniciado; tarefa movida para in-progress."
+    - "2025-11-08: Wizard de CT-e consolidado com validações, cancelamento e eventos completos."

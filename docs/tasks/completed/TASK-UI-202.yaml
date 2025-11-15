@@ -1,0 +1,33 @@
+version: 1
+metadata:
+  id: "TASK-UI-202"
+  specId: "SPEC-UI-002"
+  title: "Migrar telas principais de CT-E"
+  assignees:
+    - "frontend-team"
+  createdAt: "2025-02-14"
+  completedAt: "2025-11-08"
+  status: "completed"
+context:
+  summary: >
+    Reescrever listagens e detalhes de CT-E utilizando os componentes do tema Muse sem alterar integrações existentes com o backend.
+  deliverables:
+    - "Página de listagem de CT-E com tabela Muse, filtros e paginação migrados."
+    - "Página de detalhe de CT-E com ações atuais preservadas e layout Muse."
+plan:
+  implementationSteps:
+    - "Inventariar componentes legacy usados nas telas atuais e definir substitutos no tema."
+    - "Reimplementar listagem consumindo os serviços atuais e validando estados de loading/erro."
+    - "Refatorar página de detalhes garantindo compatibilidade de ações (emissão, cancelamento, eventos)."
+  dependencies:
+    - "Conclusão da TASK-UI-201 para disponibilizar layout e estilos globais."
+links:
+  pullRequests: []
+  relatedDocs:
+    - "docs/specs/archive/SPEC-UI-002.yaml"
+tracking:
+  statusNotes:
+    - "2025-02-14: Painel de detalhes integrado ao módulo CT-e com dados reais."
+    - "2025-02-14: Tela principal de CT-e remodelada com componentes Muse e filtros integrados."
+    - "2025-02-14: Trabalho iniciado; tarefa movida para in-progress."
+    - "2025-11-08: Listagem e detalhes CT-e consolidados no layout Muse com ações preservadas."

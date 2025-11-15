@@ -1,0 +1,32 @@
+version: 1
+metadata:
+  id: "TASK-UI-201"
+  specId: "SPEC-UI-002"
+  title: "Estabelecer base do tema Muse"
+  assignees:
+    - "frontend-team"
+  createdAt: "2025-02-14"
+  completedAt: "2025-11-08"
+  status: "completed"
+context:
+  summary: >
+    Importar o Muse Ant Design Dashboard, configurar layout global e tokens de estilo para preparar o repositório para a migração do módulo CT-E.
+  deliverables:
+    - "Layout principal com header e sidebar do tema Muse operando no Next.js App Router."
+    - "Configurações de tema (cores, tipografia, espaçamentos) aplicadas globalmente e documentadas."
+plan:
+  implementationSteps:
+    - "Mapear componentes necessários do tema Muse e definir pontos de extensão."
+    - "Configurar assets, estilos globais e provedores requeridos pelo dashboard."
+    - "Substituir layout root atual por estrutura baseada no Muse com navegação funcional."
+  dependencies:
+    - "Alinhamento com UX sobre eventuais customizações obrigatórias."
+links:
+  pullRequests: []
+  relatedDocs:
+    - "docs/specs/archive/SPEC-UI-002.yaml"
+tracking:
+  statusNotes:
+    - "2025-02-14: Layout principal migrado para Muse com navegação lateral e header atualizados."
+    - "2025-02-14: Trabalho iniciado; tarefa movida para in-progress."
+    - "2025-11-08: Layout base e tokens Muse implantados em produção do portal CT-e."

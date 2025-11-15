@@ -1,0 +1,77 @@
+id: "SPEC-UI-002"
+title: "Replataforma do módulo CT-E com Muse Ant Design Dashboard"
+status: "completed"
+app: "nfse-frontend"
+createdAt: "2025-02-14"
+updatedAt: "2025-11-08"
+owners:
+  - "frontend-team"
+stakeholders:
+  - "produto"
+  - "ux"
+  - "engenharia-frontend"
+context:
+  - "O frontend atual possui múltiplos padrões de layout e componentes customizados que dificultam manutenção e evolução."
+  - "O repositório inclui o tema Muse Ant Design Dashboard (pasta `muse-ant-design-dashboard-main`), que deve tornar-se o tema oficial Vignette."
+  - "O módulo de CT-E é a área crítica em produção e precisa manter funcionalidades e integrações de backend sem interrupção."
+problem:
+  - "As telas de CT-E apresentam inconsistências visuais, falta de responsividade e não reutilizam os componentes do novo tema."
+  - "Existe código legado compartilhado com outros módulos que atrapalha o reaproveitamento do tema e dificulta a modernização."
+goals:
+  - "Refatorar a estrutura base (layout, navegação, header, sidebar) para usar os componentes do Muse Ant Design Dashboard."
+  - "Migrar todas as telas e fluxos do módulo CT-E para componentes do novo tema preservando integrações com o backend atual."
+  - "Remover código morto ou herdado dos demais módulos, preparando o repositório para reconstrução futura dessas áreas."
+nonGoals:
+  - "Alterar regras de negócio ou endpoints do backend `nfse-backend`."
+  - "Implementar novos fluxos além dos já existentes no módulo CT-E."
+  - "Migrar imediatamente os demais módulos; ficarão como trabalho futuro após a consolidação do tema."
+deliverables:
+  - "Layout base do aplicativo implementado com o tema Muse (estrutura, navegação, estilos globais)."
+  - "Páginas e componentes do módulo CT-E reescritos consumindo apenas componentes do tema."
+  - "Camada de integração com o backend validada para cada fluxo de CT-E (listagens, detalhes, emissões, uploads)."
+  - "Guia de adoção descrevendo padrões de uso dos componentes Muse aplicados no projeto."
+acceptanceCriteria:
+  - "O aplicativo carrega com o layout do Muse Ant Design Dashboard, incluindo navegação lateral e cabeçalho responsivo."
+  - "Todos os fluxos do módulo CT-E funcionam end-to-end consumindo o backend existente, sem regressões observadas."
+  - "Nenhum componente legacy específico de CT-E permanece na base; somente wrappers necessários para integração."
+  - "Testes automatizados de UI/unit (existentes ou novos) cobrem os principais fluxos de CT-E."
+dependencies:
+  - "Biblioteca Muse Ant Design Dashboard (`docs/muse-ant-design-dashboard-main`)."
+  - "Endpoints de CT-E expostos pelo backend `nfse-backend`."
+  - "Tokens e credenciais atuais usados pelo frontend para autenticação e acesso às APIs."
+milestones:
+  - name: "Fundação do tema"
+    due: "2025-02-28"
+    exitCriteria:
+      - "Layout base importado do tema Muse com navegação funcional."
+      - "Tokens de estilo (cores, tipografia, espaçamentos) aplicados globalmente."
+  - name: "Migração das telas principais de CT-E"
+    due: "2025-03-14"
+    exitCriteria:
+      - "Listagem de CT-E migrada para componentes Muse (tabela, filtros, paginação)."
+      - "Detalhe de CT-E refatorado preservando todas as ações disponíveis."
+  - name: "Fluxos avançados e hardening"
+    due: "2025-03-28"
+    exitCriteria:
+      - "Fluxos de emissão, cancelamento e eventos complementares reimplementados com componentes do tema."
+      - "Testes E2E e smoke rodando cobrindo cenários críticos."
+risks:
+  - "Possível incompatibilidade de componentes Muse com requisitos específicos do módulo CT-E (ex.: uploads grandes, formulários complexos)."
+  - "Cronograma depende de alinhamento entre times de produto e UX para aprovar adaptações do tema."
+  - "Refatoração ampla pode introduzir regressões de integração caso não haja bateria de testes suficiente."
+mitigations:
+  - "Validar previamente componentes críticos (upload, modal, tabela) com dados reais de CT-E."
+  - "Realizar checkpoints semanais com UX/produto para tratar lacunas de design."
+  - "Definir suíte mínima de testes automatizados e smoke manual antes de remover código legado."
+openQuestions:
+  - "Quais telas secundárias de CT-E podem ser postergadas sem risco ao negócio?"
+  - "Há requisitos de acessibilidade adicionais para o novo tema?"
+  - "Precisamos manter alguma personalização de branding além do que o tema oferece?"
+outcomes:
+  - "MainLayout, tokens e autenticação carregam 100% com o tema Muse unificando UX."
+  - "Listagens, detalhes e wizard de CT-e migrados para componentes Muse preservando integrações Focus."
+  - "Funcionalidades avançadas (cancelamento/eventos) e remoção do legado NFSe concluídas sem regressão."
+links:
+  documentation:
+    - label: "Muse Ant Design Dashboard"
+      url: "muse-ant-design-dashboard-main"

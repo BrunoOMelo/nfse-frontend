@@ -1,0 +1,646 @@
+```json
+{
+  "designSystem": {
+    "metadata": {
+      "name": "HirePrice Analytics Dashboard",
+      "version": "1.0",
+      "primaryFont": "Urbanist",
+      "designLanguage": "Modern SaaS Dashboard with Card-Based Layout"
+    },
+    
+    "colorPalette": {
+      "primary": {
+        "brand": "#3e30d9",
+        "brandHover": "#2f23b8",
+        "brandLight": "#5347e8",
+        "description": "Primary brand color used for active navigation, primary buttons, and key interactive elements"
+      },
+      "accent": {
+        "success": "#51b206",
+        "successBackground": "rgba(81, 178, 6, 0.1)",
+        "phone": "#51b206",
+        "description": "Success states, positive metrics, phone/call actions"
+      },
+      "neutral": {
+        "background": "#f1f3f9",
+        "cardBackground": "#ffffff",
+        "cardBackgroundAlt": "#f8f9fd",
+        "border": "#e8eaf2",
+        "borderLight": "#f0f1f7",
+        "text": {
+          "primary": "#1a1d2e",
+          "secondary": "#6b7280",
+          "tertiary": "#9ca3af",
+          "label": "#8b92a7"
+        },
+        "icon": {
+          "default": "#6b7280",
+          "active": "#3e30d9",
+          "inactive": "#9ca3af"
+        }
+      },
+      "chart": {
+        "vacancies": "#3e30d9",
+        "candidates": "#ef4444",
+        "gridLines": "#e8eaf2",
+        "tooltipBackground": "#3e30d9",
+        "tooltipText": "#ffffff"
+      },
+      "gradients": {
+        "none": "No gradients used in this design system - all colors are solid"
+      }
+    },
+
+    "typography": {
+      "fontFamily": {
+        "primary": "Urbanist, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "fallback": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif"
+      },
+      "sizes": {
+        "heading1": {
+          "size": "32px",
+          "weight": "600",
+          "lineHeight": "1.3",
+          "usage": "Main greeting text"
+        },
+        "heading2": {
+          "size": "48px",
+          "weight": "700",
+          "lineHeight": "1.2",
+          "usage": "Large metric numbers (418, 21, 14, 261)"
+        },
+        "heading3": {
+          "size": "20px",
+          "weight": "600",
+          "lineHeight": "1.4",
+          "usage": "Section titles, card headers"
+        },
+        "body": {
+          "size": "14px",
+          "weight": "400",
+          "lineHeight": "1.5",
+          "usage": "Standard text, labels"
+        },
+        "bodyMedium": {
+          "size": "14px",
+          "weight": "500",
+          "lineHeight": "1.5",
+          "usage": "Employee names, emphasized text"
+        },
+        "bodySemibold": {
+          "size": "14px",
+          "weight": "600",
+          "lineHeight": "1.5",
+          "usage": "Metric labels, button text"
+        },
+        "caption": {
+          "size": "12px",
+          "weight": "400",
+          "lineHeight": "1.4",
+          "usage": "Secondary labels, timestamps"
+        },
+        "captionMedium": {
+          "size": "12px",
+          "weight": "500",
+          "lineHeight": "1.4",
+          "usage": "Percentage indicators, small labels"
+        }
+      },
+      "colorUsage": {
+        "heading": "#1a1d2e",
+        "body": "#1a1d2e",
+        "label": "#8b92a7",
+        "metric": "#1a1d2e",
+        "metricChange": "#51b206",
+        "secondary": "#6b7280",
+        "disabled": "#9ca3af"
+      }
+    },
+
+    "spacing": {
+      "scale": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "12px",
+        "lg": "16px",
+        "xl": "20px",
+        "2xl": "24px",
+        "3xl": "32px",
+        "4xl": "48px"
+      },
+      "component": {
+        "cardPadding": "24px",
+        "cardGap": "20px",
+        "sectionGap": "20px",
+        "iconSpacing": "12px",
+        "listItemPadding": "16px",
+        "buttonPadding": "12px 24px"
+      }
+    },
+
+    "components": {
+      "cards": {
+        "default": {
+          "background": "#ffffff",
+          "border": "none",
+          "borderRadius": "16px",
+          "shadow": "0 2px 8px rgba(26, 29, 46, 0.04)",
+          "padding": "24px",
+          "hoverShadow": "0 4px 12px rgba(26, 29, 46, 0.08)",
+          "transition": "box-shadow 0.3s ease",
+          "description": "Primary card container for all dashboard sections"
+        },
+        "metricCard": {
+          "background": "#ffffff",
+          "border": "none",
+          "borderRadius": "16px",
+          "shadow": "0 2px 8px rgba(26, 29, 46, 0.04)",
+          "padding": "24px",
+          "layout": "vertical",
+          "icon": {
+            "size": "20px",
+            "color": "#6b7280",
+            "marginBottom": "16px"
+          },
+          "label": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "color": "#8b92a7",
+            "marginBottom": "8px"
+          },
+          "value": {
+            "fontSize": "48px",
+            "fontWeight": "700",
+            "color": "#1a1d2e",
+            "lineHeight": "1.1"
+          },
+          "change": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#51b206",
+            "display": "inline-flex",
+            "alignItems": "center",
+            "marginTop": "8px"
+          }
+        }
+      },
+
+      "buttons": {
+        "primary": {
+          "background": "#3e30d9",
+          "text": "#ffffff",
+          "border": "none",
+          "borderRadius": "12px",
+          "padding": "12px 24px",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "shadow": "none",
+          "hover": {
+            "background": "#2f23b8",
+            "shadow": "0 2px 8px rgba(62, 48, 217, 0.2)"
+          },
+          "active": {
+            "background": "#2619a0"
+          },
+          "transition": "all 0.2s ease"
+        },
+        "icon": {
+          "background": "#51b206",
+          "iconColor": "#ffffff",
+          "border": "none",
+          "borderRadius": "12px",
+          "size": "48px",
+          "iconSize": "20px",
+          "shadow": "none",
+          "hover": {
+            "background": "#449505",
+            "shadow": "0 2px 8px rgba(81, 178, 6, 0.2)"
+          },
+          "description": "Used for phone/action buttons"
+        },
+        "ghost": {
+          "background": "transparent",
+          "text": "#6b7280",
+          "border": "none",
+          "borderRadius": "8px",
+          "padding": "8px 16px",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "hover": {
+            "background": "#f8f9fd",
+            "text": "#1a1d2e"
+          }
+        }
+      },
+
+      "navigation": {
+        "topNav": {
+          "background": "#ffffff",
+          "borderBottom": "1px solid #e8eaf2",
+          "height": "72px",
+          "padding": "0 32px",
+          "items": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#6b7280",
+            "padding": "8px 20px",
+            "borderRadius": "12px",
+            "spacing": "8px",
+            "active": {
+              "background": "#3e30d9",
+              "color": "#ffffff"
+            },
+            "hover": {
+              "background": "#f8f9fd",
+              "color": "#1a1d2e"
+            }
+          }
+        },
+        "sideNav": {
+          "background": "#f8f9fd",
+          "width": "72px",
+          "padding": "24px 0",
+          "items": {
+            "size": "48px",
+            "iconSize": "24px",
+            "iconColor": "#6b7280",
+            "borderRadius": "12px",
+            "margin": "8px 12px",
+            "active": {
+              "background": "#ffffff",
+              "iconColor": "#3e30d9",
+              "shadow": "0 2px 4px rgba(26, 29, 46, 0.04)"
+            },
+            "hover": {
+              "background": "#ffffff",
+              "iconColor": "#1a1d2e"
+            }
+          }
+        }
+      },
+
+      "charts": {
+        "lineChart": {
+          "container": {
+            "background": "#ffffff",
+            "padding": "24px",
+            "borderRadius": "16px"
+          },
+          "lines": {
+            "vacancies": {
+              "stroke": "#3e30d9",
+              "strokeWidth": "2px",
+              "fill": "rgba(62, 48, 217, 0.1)",
+              "fillOpacity": "0.3"
+            },
+            "candidates": {
+              "stroke": "#ef4444",
+              "strokeWidth": "2px",
+              "fill": "none"
+            }
+          },
+          "grid": {
+            "color": "#e8eaf2",
+            "strokeWidth": "1px",
+            "dashArray": "4 4"
+          },
+          "axes": {
+            "color": "#9ca3af",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "tooltip": {
+            "background": "#3e30d9",
+            "text": "#ffffff",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "padding": "6px 12px",
+            "borderRadius": "6px",
+            "shadow": "0 4px 12px rgba(62, 48, 217, 0.3)"
+          },
+          "legend": {
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "spacing": "16px",
+            "dotSize": "8px"
+          }
+        },
+        "progressBar": {
+          "height": "6px",
+          "background": "#e8eaf2",
+          "borderRadius": "3px",
+          "fill": "#3e30d9",
+          "fillBorderRadius": "3px"
+        }
+      },
+
+      "table": {
+        "container": {
+          "background": "#ffffff",
+          "borderRadius": "16px",
+          "padding": "24px",
+          "shadow": "0 2px 8px rgba(26, 29, 46, 0.04)"
+        },
+        "header": {
+          "background": "transparent",
+          "borderBottom": "1px solid #e8eaf2",
+          "padding": "0 0 16px 0",
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "color": "#8b92a7",
+          "textTransform": "none"
+        },
+        "row": {
+          "background": "transparent",
+          "borderBottom": "1px solid #f0f1f7",
+          "padding": "16px 0",
+          "hover": {
+            "background": "#f8f9fd"
+          }
+        },
+        "cell": {
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "color": "#1a1d2e",
+          "padding": "0 12px"
+        },
+        "avatar": {
+          "size": "36px",
+          "borderRadius": "50%",
+          "border": "none"
+        }
+      },
+
+      "lists": {
+        "countryInsight": {
+          "item": {
+            "padding": "12px 0",
+            "borderBottom": "none",
+            "layout": "flex",
+            "alignItems": "center",
+            "gap": "12px"
+          },
+          "flag": {
+            "size": "28px",
+            "borderRadius": "50%",
+            "border": "2px solid #ffffff",
+            "shadow": "0 2px 4px rgba(26, 29, 46, 0.08)"
+          },
+          "label": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1a1d2e",
+            "flex": "1"
+          },
+          "percentage": {
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "color": "#6b7280"
+          },
+          "progressBar": {
+            "height": "6px",
+            "background": "#e8eaf2",
+            "fill": "#3e30d9",
+            "borderRadius": "3px",
+            "marginTop": "6px"
+          }
+        },
+        "vacancy": {
+          "item": {
+            "padding": "16px",
+            "background": "#ffffff",
+            "borderRadius": "12px",
+            "border": "1px solid #e8eaf2",
+            "marginBottom": "12px",
+            "hover": {
+              "border": "1px solid #3e30d9",
+              "shadow": "0 2px 8px rgba(62, 48, 217, 0.1)"
+            }
+          },
+          "logo": {
+            "size": "48px",
+            "borderRadius": "8px",
+            "background": "#f8f9fd",
+            "padding": "8px"
+          },
+          "title": {
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "color": "#1a1d2e"
+          },
+          "link": {
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "color": "#3e30d9",
+            "textDecoration": "none",
+            "hover": {
+              "textDecoration": "underline"
+            }
+          }
+        }
+      },
+
+      "interviewCard": {
+        "container": {
+          "background": "#ffffff",
+          "padding": "20px",
+          "borderRadius": "12px",
+          "border": "none",
+          "layout": "flex",
+          "alignItems": "center",
+          "gap": "16px"
+        },
+        "avatar": {
+          "size": "48px",
+          "borderRadius": "50%",
+          "border": "none"
+        },
+        "info": {
+          "role": {
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "color": "#8b92a7",
+            "marginBottom": "4px"
+          },
+          "name": {
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "color": "#1a1d2e"
+          }
+        },
+        "time": {
+          "label": {
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "color": "#8b92a7",
+            "marginBottom": "4px"
+          },
+          "value": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1a1d2e"
+          }
+        },
+        "company": {
+          "logo": {
+            "size": "20px",
+            "marginRight": "6px"
+          },
+          "name": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1a1d2e"
+          }
+        }
+      },
+
+      "icons": {
+        "sizing": {
+          "small": "16px",
+          "medium": "20px",
+          "large": "24px"
+        },
+        "colors": {
+          "default": "#6b7280",
+          "active": "#3e30d9",
+          "success": "#51b206",
+          "onPrimary": "#ffffff",
+          "description": "Icons inherit color from context, no background colors on icons themselves"
+        },
+        "usage": {
+          "navigation": {
+            "color": "#6b7280",
+            "activeColor": "#3e30d9",
+            "size": "24px",
+            "containerBackground": "transparent",
+            "activeContainerBackground": "#ffffff"
+          },
+          "metric": {
+            "color": "#6b7280",
+            "size": "20px",
+            "background": "none"
+          },
+          "action": {
+            "color": "#ffffff",
+            "size": "20px",
+            "containerBackground": "#51b206",
+            "containerSize": "48px",
+            "containerBorderRadius": "12px"
+          }
+        }
+      },
+
+      "badges": {
+        "percentage": {
+          "positive": {
+            "background": "rgba(81, 178, 6, 0.1)",
+            "text": "#51b206",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "padding": "4px 0",
+            "borderRadius": "0",
+            "border": "none"
+          }
+        }
+      }
+    },
+
+    "effects": {
+      "shadows": {
+        "card": "0 2px 8px rgba(26, 29, 46, 0.04)",
+        "cardHover": "0 4px 12px rgba(26, 29, 46, 0.08)",
+        "button": "none",
+        "buttonHover": "0 2px 8px rgba(62, 48, 217, 0.2)",
+        "modal": "0 8px 32px rgba(26, 29, 46, 0.12)",
+        "dropdown": "0 4px 16px rgba(26, 29, 46, 0.08)",
+        "description": "Shadows are subtle and only applied to card containers, not icons or text"
+      },
+      "borderRadius": {
+        "small": "8px",
+        "medium": "12px",
+        "large": "16px",
+        "full": "50%",
+        "usage": {
+          "cards": "16px",
+          "buttons": "12px",
+          "inputs": "12px",
+          "avatars": "50%",
+          "badges": "6px",
+          "navigationItems": "12px"
+        }
+      },
+      "transitions": {
+        "fast": "0.15s ease",
+        "normal": "0.2s ease",
+        "slow": "0.3s ease",
+        "properties": ["background", "color", "box-shadow", "transform", "border-color"]
+      }
+    },
+
+    "layout": {
+      "grid": {
+        "columns": 12,
+        "gap": "20px",
+        "container": "1440px",
+        "padding": "32px"
+      },
+      "dashboard": {
+        "sidebarWidth": "72px",
+        "headerHeight": "72px",
+        "contentPadding": "32px",
+        "cardGap": "20px"
+      }
+    },
+
+    "criticalRules": {
+      "doNot": [
+        "DO NOT apply gradients to any elements - this design uses solid colors only",
+        "DO NOT apply shadows to icons - shadows only on card containers",
+        "DO NOT apply background colors to icons unless they are action buttons (phone icon)",
+        "DO NOT use border radius larger than 16px except for circular avatars",
+        "DO NOT apply primary brand color (#3e30d9) to text - use for backgrounds and icons only",
+        "DO NOT use bold weight (700) except for large metric numbers",
+        "DO NOT apply card styling to individual elements within cards",
+        "DO NOT use gradient overlays on charts - use solid fill with opacity",
+        "DO NOT apply shadows to buttons in default state - only on hover",
+        "DO NOT use bright green (#51b206) for anything except success states, metrics, and phone actions"
+      ],
+      "always": [
+        "ALWAYS use solid colors, never gradients",
+        "ALWAYS apply shadows to containers, not content",
+        "ALWAYS use #ffffff for card backgrounds with subtle shadows",
+        "ALWAYS use #3e30d9 for primary interactive elements",
+        "ALWAYS use 16px border radius for cards",
+        "ALWAYS use Urbanist font family",
+        "ALWAYS maintain consistent 20px gap between cards",
+        "ALWAYS use subtle hover states with shadow increases",
+        "ALWAYS keep icon colors neutral (#6b7280) unless active state",
+        "ALWAYS use proper spacing scale (multiples of 4px)"
+      ],
+      "colorApplication": {
+        "primary": "Active navigation items (background), primary buttons (background), progress bars (fill), chart lines (stroke)",
+        "success": "Metric changes (text), phone button (background), positive indicators",
+        "neutral": "Card backgrounds, borders, text, inactive icons",
+        "chart": "Line strokes only, not backgrounds"
+      }
+    },
+
+    "responsiveness": {
+      "breakpoints": {
+        "mobile": "320px - 767px",
+        "tablet": "768px - 1023px",
+        "desktop": "1024px - 1439px",
+        "wide": "1440px+"
+      },
+      "adaptations": {
+        "mobile": {
+          "sidebar": "Hidden or collapsed to bottom navigation",
+          "cards": "Full width, stacked vertically",
+          "padding": "16px",
+          "fontSize": "Scale down by 10%"
+        }
+      }
+    }
+  }
+}
+```
